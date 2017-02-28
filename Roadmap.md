@@ -1,10 +1,10 @@
-- [ ] **1.**  analyze use-cases, design goals, student needs
-- [ ] **2.**  brainstorm & select framework features
-- [ ] **3.**  find more developers (convince them with feature list)
-- [ ] **4.**  implement framework, freeze main features
-- [ ] **5.**  convert and add content from latex4ei cheat sheets
-- [ ] **6.**  cleanup
-- [ ] **7.**  go online, integrate latex4ei into start page
-- [ ] **8.**  ask "Fachschaften" for support
-- [ ] **9.**  get feedback, make improvements
-- [ ] **10.** spread to all researches at TUM
+- [ ] analyze use-cases, design goals, student needs
+- [ ] brainstorm & select framework features
+- [ ] find more developers (convince them with feature list)
+- [ ] implement framework, freeze main features
+- [ ] convert and add content from latex4ei cheat sheets
+- [ ] cleanup
+- [ ] go online, integrate latex4ei into start page
+- [ ] ask "Fachschaften" for support
+- [ ] get feedback, make improvements
+- [ ] spread to all researches at TUM
