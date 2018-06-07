@@ -1,5 +1,6 @@
-Welcome to the tex4tum wiki!
+Welcome to the TeX4TUM wiki!
 
 * [[Requirements]]
 * [[Roadmap]]
+* [[StudySmarter-Hackaton]]
 
